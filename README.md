@@ -1,16 +1,27 @@
-## Hi there 👋
+<p align="center">
+  <img src="banner.svg" width="100%" alt="pedroDev: sites para o seu negócio">
+</p>
 
-<!--
-**devpedrohenriquemelo-coder/devpedrohenriquemelo-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Olá, eu sou o Pedro 👋
 
-Here are some ideas to get you started:
+Crio sites para empresas que querem mostrar seus serviços, seus trabalhos e facilitar o contato com clientes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### O que o seu site pode ter
+
+<p align="center">
+  <img src="servicos.svg" width="100%" alt="Serviços, história da empresa, portfólio e contato">
+</p>
+
+<!-- PROJETOS: apague esta linha e a do fechamento, depois troque os dados
+## Projetos
+
+| Projeto | O que é | Ver |
+|---|---|---|
+| Nome do cliente | Descrição curta | [Abrir site](https://link-do-site) |
+-->
+
+<!-- CONTATO: apague esta linha e a do fechamento, depois coloque seu número
+## Vamos conversar?
+
+[Chamar no WhatsApp](https://wa.me/55DDDNUMERO)
 -->
